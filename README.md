@@ -224,7 +224,7 @@ Escape from Tarkov 및 관련 명칭, 상표, 세계관에 대한 권리는 각 
 
 <div align="center">
 
-**THOSE LEFT BEHIND IN TARKOV**
+**THOSE LEFT BEHIND**
 
 *Not everyone was trying to escape.*
 
