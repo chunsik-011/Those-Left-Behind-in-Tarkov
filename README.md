@@ -1,7 +1,7 @@
 ![왼쪽부터 USEC의 지하 창고, BEAR의 벙커, SCAV의 정비소 거래소](assets/shops.webp)
 
 
-# Those Left Behind in Tarkov
+# Those Left Behind
 **타르코프에 남겨진 사람들**
 
 > 누군가는 이 도시를 탈출하기 위해 싸웠고,  
@@ -23,7 +23,7 @@
 
 일단 건전지부터 갈아 볼까요?
 
-**Those Left Behind in Tarkov**는 《Escape from Tarkov》의 세계관에서 영감을 받은 비공식 팬 게임입니다. 작은 가게를 운영하며 손님들이 가져온 물건을 감정하고, 값을 흥정하고, 이따금 그들의 이야기를 듣습니다.
+**Those Left Behind**는 《Escape from Tarkov》의 세계관에서 영감을 받은 비공식 팬 게임입니다. 작은 가게를 운영하며 손님들이 가져온 물건을 감정하고, 값을 흥정하고, 이따금 그들의 이야기를 듣습니다.
 
 ## EP. 01 — 남겨진 아이들
 
